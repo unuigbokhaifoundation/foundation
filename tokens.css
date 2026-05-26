@@ -1,0 +1,167 @@
+/* =============================================================
+   Strategus — Design System Tokens
+   ============================================================= */
+
+@font-face { font-family: "Lato"; font-style: normal; font-weight: 100; src: url("fonts/Lato-Thin.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: italic; font-weight: 100; src: url("fonts/Lato-ThinItalic.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: normal; font-weight: 300; src: url("fonts/Lato-Light.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: italic; font-weight: 300; src: url("fonts/Lato-LightItalic.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: normal; font-weight: 400; src: url("fonts/Lato-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: italic; font-weight: 400; src: url("fonts/Lato-Italic.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: normal; font-weight: 700; src: url("fonts/Lato-Bold.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: italic; font-weight: 700; src: url("fonts/Lato-BoldItalic.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: normal; font-weight: 900; src: url("fonts/Lato-Black.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Lato"; font-style: italic; font-weight: 900; src: url("fonts/Lato-BlackItalic.ttf") format("truetype"); font-display: swap; }
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  /* === BRAND CORE === */
+  --st-sky-500:         #5BC3F5;
+  --st-teal-700:        #005F85;
+  --st-mustard-500:     #F1B53D;
+  --st-orange-500:      #E3530F;
+  --st-green-500:       #42AC49;
+
+  /* === BRAND-ADJACENT === */
+  --st-navy-900:        rgb(2, 50, 69);
+  --st-navy-800:        rgb(1, 52, 73);
+  --st-navy-700:        rgb(12, 37, 47);
+  --st-teal-600:        rgb(31, 84, 105);
+  --st-teal-500:        rgb(36, 155, 199);
+  --st-sky-300:         rgb(218, 233, 240);
+  --st-sky-100:         rgb(205, 240, 254);
+  --st-orange-600:      rgb(200, 68, 26);
+  --st-green-600:       rgb(29, 158, 117);
+  --st-ink-900:         rgb(24, 22, 20);
+  --st-ink-800:         rgb(26, 24, 22);
+  --st-ink-700:         rgb(26, 35, 47);
+  --st-ink-600:         rgb(65, 64, 66);
+  --st-gray-300:        rgb(217, 217, 217);
+  --st-cream-100:       rgb(240, 237, 232);
+  --st-magenta-700:     rgb(129, 37, 80);
+  --st-white:           rgb(255, 255, 255);
+  --st-black:           rgb(0, 0, 0);
+
+  /* === TRANSLUCENT === */
+  --st-stroke-12:       rgba(255, 255, 255, 0.12);
+  --st-stroke-24:       rgba(255, 255, 255, 0.24);
+  --st-stroke-32:       rgba(255, 255, 255, 0.32);
+  --st-shadow-24:       rgba(0, 0, 0, 0.24);
+  --st-shadow-32:       rgba(0, 0, 0, 0.32);
+  --st-glass-56:        rgba(0, 0, 0, 0.56);
+
+  /* === GRADIENTS === */
+  --st-grad-brand:      linear-gradient(#005F85 0%, rgb(2, 50, 69) 100%);
+  --st-grad-icon-cyan:  linear-gradient(rgb(36, 155, 199) 0%, #5BC3F5 100%);
+
+  /* === SEMANTIC ROLES === */
+  --st-bg-canvas:       var(--st-white);
+  --st-bg-dark:         var(--st-navy-900);
+  --st-bg-hero:         var(--st-grad-brand);
+  --st-bg-social:       var(--st-ink-900);
+  --st-bg-card-light:   var(--st-sky-100);
+  --st-bg-card-panel:   var(--st-sky-300);
+  --st-bg-glass:        var(--st-glass-56);
+  --st-fg-on-dark:      var(--st-white);
+  --st-fg-on-light:     var(--st-navy-900);
+  --st-fg-muted-dark:   var(--st-cream-100);
+  --st-fg-muted-light:  var(--st-ink-700);
+  --st-accent:          var(--st-sky-500);
+  --st-action:          var(--st-orange-600);
+
+  /* === PILL COLORS === */
+  --st-pill-automotive: var(--st-sky-500);
+  --st-pill-healthcare: var(--st-green-500);
+  --st-pill-ecommerce:  var(--st-mustard-500);
+  --st-pill-linear:     var(--st-mustard-500);
+  --st-pill-ctv:        var(--st-green-500);
+
+  /* === BORDERS === */
+  --st-border-onlight:  rgb(229, 231, 235);
+  --st-border-ondark:   var(--st-stroke-12);
+
+  /* === RADII === */
+  --st-radius-xs:       4px;
+  --st-radius-sm:       6px;
+  --st-radius-md:       8px;
+  --st-radius-lg:       12px;
+  --st-radius-xl:       16px;
+  --st-radius-pill:     9999px;
+
+  /* === SHADOWS === */
+  --st-shadow-card:     0 4px 16px rgba(0, 0, 0, 0.24);
+  --st-shadow-card-lg:  0 8px 32px rgba(0, 0, 0, 0.32);
+  --st-shadow-pill:     0 2px 6px rgba(0, 0, 0, 0.24);
+  --st-blur-glass:      blur(26.6px);
+
+  /* === SPACING (8-pt scale) === */
+  --st-space-1:         4px;
+  --st-space-2:         8px;
+  --st-space-3:         12px;
+  --st-space-4:         16px;
+  --st-space-5:         20px;
+  --st-space-6:         24px;
+  --st-space-7:         32px;
+  --st-space-8:         40px;
+  --st-space-9:         48px;
+  --st-space-10:        64px;
+
+  /* === TYPE FAMILIES === */
+  --st-font-body:       "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --st-font-display:    "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --st-font-editorial:  "Playfair Display", Georgia, serif;
+  --st-font-alt-sans:   "DM Sans", "Lato", sans-serif;
+  --st-font-ui:         "Inter", "Lato", sans-serif;
+
+  /* === TYPE TOKENS === */
+  --st-display:         900 80px/1.0  var(--st-font-display);
+  --st-h-mega:          700 52px/1.05 var(--st-font-display);
+  --st-h1:              700 30px/1.4  var(--st-font-display);
+  --st-h2:              700 26px/1.4  var(--st-font-display);
+  --st-h3:              700 22px/1.4  var(--st-font-display);
+  --st-h4:              700 18px/1.4  var(--st-font-display);
+  --st-subhead:         400 22px/1.4  var(--st-font-body);
+  --st-body-lg:         400 18px/1.5  var(--st-font-body);
+  --st-body:            400 15px/1.5  var(--st-font-body);
+  --st-body-sm:         400 12px/1.4  var(--st-font-body);
+  --st-caption:         400 11px/1.3  var(--st-font-body);
+  --st-caption-italic:  italic 400 11px/1.3 var(--st-font-body);
+  --st-body-bold:       700 15px/1.5  var(--st-font-body);
+  --st-stat-label:      700 11px/1.4  var(--st-font-body);
+  --st-eyebrow:         700 18px/1.4  var(--st-font-body);
+  --st-eyebrow-sm:      700 11px/1.4  var(--st-font-body);
+  --st-stat-xl:         900 52px/1.0  var(--st-font-display);
+  --st-stat-lg:         700 36px/1.0  var(--st-font-display);
+  --st-stat-md:         700 22px/1.1  var(--st-font-display);
+  --st-pill:            700 15px/1   var(--st-font-body);
+}
+
+/* === SEMANTIC HELPERS === */
+.st-eyebrow,
+[data-st="eyebrow"] {
+  font: var(--st-eyebrow-sm);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.st-bullet::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: var(--st-action);
+  margin-right: 12px;
+  vertical-align: -1px;
+  flex: 0 0 12px;
+}
+
+.st-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: var(--st-radius-pill);
+  font: var(--st-pill);
+  white-space: nowrap;
+}
